@@ -1,17 +1,13 @@
-#---------------------- Uniform Distribution ----------------------
+#---------------------- Uniform Distribution -------------------
 
 xValues <- c(...)
 k <- length(xValues)
 x <- 
 
-# P(X = x)
-prob_exact <- 1 / k
+prob_exact <- 1 / k     # P(X = x)
+prob_less_equal <- sum(xValues <= x) / k    # P(X <= x)
 
-# P(X <= x)
-prob_less_equal <- sum(xValues <= x) / k
-
-# Mean
-mu <- sum(xValues) / k
+mu <- sum(xValues) / k     # Mean
 
 # Variance
 variance <- sum((xValues - mu)^2) / k
