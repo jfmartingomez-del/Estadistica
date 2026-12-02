@@ -1,0 +1,24 @@
+#------------- FISHER F -------------
+# X ~ F(df1, df2)
+
+df1 <-
+df2 <-
+x <-
+
+density <- df(x, df1 = df1, df2 = df2)             # f(x)
+
+prob_less_equal <- pf(x,
+                      df1 = df1,
+                      df2 = df2)                    # P(X <= x)
+
+prob_greater <- 1 - pf(x,
+                       df1 = df1,
+                       df2 = df2)                   # P(X > x)
+
+mu <- df2 / (df2 - 2)
+
+variance <- (2 * df2^2 * (df1 + df2 - 2)) /
+            (df1 * (df2 - 2)^2 * (df2 - 4))
+
+standard_deviation <- sqrt(variance)
+#------------------------------------
