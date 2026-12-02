@@ -1,6 +1,5 @@
 #---------------------- Uniform Distribution -------------------
-
-xValues <- c(...)
+xValues <- c() # Possible outputs
 k <- length(xValues)
 x <- 
 
@@ -8,11 +7,6 @@ prob_exact <- 1 / k     # P(X = x)
 prob_less_equal <- sum(xValues <= x) / k    # P(X <= x)
 
 mu <- sum(xValues) / k     # Mean
-
-# Variance
 variance <- sum((xValues - mu)^2) / k
-
-# Standard deviation
 standard_deviation <- sqrt(variance)
-
 #---------------------------------------------------------------
