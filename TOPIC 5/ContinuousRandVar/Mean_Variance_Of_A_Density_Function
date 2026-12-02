@@ -1,0 +1,32 @@
+#------------- CONTINUOUS RANDOM VARIABLE -------------
+
+# Density function
+f <- function(x) {
+  
+}
+
+# Check that f(x) is a density function
+integrate(f, -Inf, Inf)   # Must be 1
+
+
+# Mean: E(X)
+x_f <- function(x) x * f(x)
+mu <- integrate(x_f, -Inf, Inf)$value
+
+
+# Modify the function
+x2_f <- function(x) x^2 * f(x)
+EX2 <- integrate(x2_f, -Inf, Inf)$value
+# Variance
+variance <- EX2 - mu^2
+
+
+# Standard deviation
+standard_deviation <- sqrt(variance)
+
+
+mu
+variance
+standard_deviation
+
+#------------------------------------------------------
