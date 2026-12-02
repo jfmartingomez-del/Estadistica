@@ -1,5 +1,4 @@
 #------------- GEOMETRIC -------------
-
 # X ~ G(p)
 
 p <-
@@ -13,5 +12,4 @@ prob_less_equal <- pgeom(x - 1, prob = p)  # P(X <= x)
 mu <- 1 / p
 variance <- q / p^2
 standard_deviation <- sqrt(variance)
-
 #-------------------------------------
