@@ -1,0 +1,14 @@
+#------------- CHI-SQUARE -------------
+# X ~ Chi-square(df)
+
+df <-
+x <-
+
+density <- dchisq(x, df = df)               # f(x)
+prob_less_equal <- pchisq(x, df = df)        # P(X <= x)
+prob_greater <- 1 - pchisq(x, df = df)       # P(X > x)
+
+mu <- df
+variance <- 2 * df
+standard_deviation <- sqrt(variance)
+#--------------------------------------
