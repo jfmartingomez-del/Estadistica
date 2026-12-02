@@ -1,0 +1,15 @@
+#------------- STUDENT T -------------
+# X ~ T(df)
+
+df <-
+x <-
+
+density <- dt(x, df = df)              # f(x)
+prob_less_equal <- pt(x, df = df)      # P(X <= x)
+prob_greater <- 1 - pt(x, df = df)     # P(X > x)
+
+mu <- 0
+
+variance <- df / (df - 2)              # if df > 2
+standard_deviation <- sqrt(variance)
+#-------------------------------------
