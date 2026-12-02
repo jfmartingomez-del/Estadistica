@@ -1,0 +1,12 @@
+#------------- BERNOULLI -------------
+# X ~ Bernoulli(p)
+
+p <-
+x <-   # x can only be 0 or 1
+
+prob_exact <- ifelse(x == 1, p, 1 - p)   # P(X = x)
+
+mu <- p
+variance <- p * (1 - p)
+standard_deviation <- sqrt(variance)
+#-------------------------------------
