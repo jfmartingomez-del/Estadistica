@@ -1,0 +1,15 @@
+#------------- CONTINUOUS UNIFORM -------------
+# X ~ U(a,b)
+
+a <-
+b <-
+x <-
+
+density <- dunif(x, min = a, max = b)              # f(x)
+prob_less_equal <- punif(x, min = a, max = b)      # P(X <= x)
+prob_greater <- 1 - punif(x, min = a, max = b)     # P(X > x)
+
+mu <- (a + b) / 2
+variance <- (b - a)^2 / 12
+standard_deviation <- sqrt(variance)
+#----------------------------------------------
