@@ -1,0 +1,13 @@
+#------------- NORMAL -------------
+# X ~ N(mu, sigma)
+
+mu <-
+sigma <-
+x <-
+
+density <- dnorm(x, mean = mu, sd = sigma)            # f(x)
+prob_less_equal <- pnorm(x, mean = mu, sd = sigma)    # P(X <= x)
+prob_greater <- 1 - pnorm(x, mean = mu, sd = sigma)   # P(X > x)
+
+variance <- sigma^2
+#----------------------------------
