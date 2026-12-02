@@ -6,4 +6,6 @@ p <-
 P(X = a) <- dbinom(a, n, p)
 P(X <= a) <- pbinom(a,n,p)
 mu <- n*p
+Variance <- n*p*(1-p)
+Standard_deviation <- sqrt(Variance)
 #--------------------------------------------------
