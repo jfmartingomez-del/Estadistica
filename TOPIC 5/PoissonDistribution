@@ -1,0 +1,14 @@
+#--------------POISSON--------------
+# X ~ P(lambda)
+
+lambda <-
+x <-
+
+prob_exact <- dpois(x, lambda = lambda) # P(X = x)
+prob_less_equal <- ppois(x, lambda = lambda) # P(X <= x)
+
+mu <- lambda
+variance <- lambda
+standard_deviation <- sqrt(variance)
+
+#-----------------------------------
