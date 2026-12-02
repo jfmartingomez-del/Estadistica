@@ -1,0 +1,17 @@
+#------------- GEOMETRIC -------------
+
+# X ~ G(p)
+
+p <-
+x <-
+
+q <- 1 - p
+
+prob_exact <- dgeom(x - 1, prob = p)       # P(X = x)
+prob_less_equal <- pgeom(x - 1, prob = p)  # P(X <= x)
+
+mu <- 1 / p
+variance <- q / p^2
+standard_deviation <- sqrt(variance)
+
+#-------------------------------------
