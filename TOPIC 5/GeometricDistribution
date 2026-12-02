@@ -1,9 +1,8 @@
 #------------- GEOMETRIC -------------
 # X ~ G(p)
 
-p <-
-x <-
-
+p <-        # Probability of success
+x <-        # Position of the first success
 q <- 1 - p
 
 prob_exact <- dgeom(x - 1, prob = p)       # P(X = x)
