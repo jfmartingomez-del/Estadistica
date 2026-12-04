@@ -1,0 +1,21 @@
+#------------- DENSITY -> DISTRIBUTION -------------
+# Density function
+f <- function(x) {
+  
+  # Write f(x) here
+  
+}
+
+# Distribution function F(x) = P(X <= x)
+F <- function(x) {
+  integrate(f, -Inf, x)$value
+}
+
+# Plot F(x)
+curve(sapply(x, F),
+      from = -5,
+      to = 5,
+      xlab = "x",
+      ylab = "F(x)",
+      main = "Distribution function F(x)")
+#---------------------------------------------------
