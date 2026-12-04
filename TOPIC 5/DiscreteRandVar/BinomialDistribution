@@ -3,9 +3,9 @@
 n <-
 p <-
 
-prob_exact <- dbinom(a, n, p)  # P(X = a)
-prob_less_equal <- pbinom(a,n,p)   # P(X <= a)
-mu <- n*p
-Variance <- n*p*(1-p)
-Standard_deviation <- sqrt(Variance)
+prob_exact <- dbinom(a, n, p) ; prob_exact  # P(X = a)
+prob_less_equal <- pbinom(a,n,p) ; prob_less_equal # P(X <= a)
+mu <- n*p ; mu
+Variance <- n*p*(1-p) ; Variance
+Standard_deviation <- sqrt(Variance) ; Standard_deviation
 #--------------------------------------------------
