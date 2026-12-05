@@ -1,1 +1,1 @@
-c <- uniroot(function(c) {...}, interval = c(..., ...))$root ; c
+c <- uniroot(function(c) {... (Equation you got)}, interval = c((Range of search)..., ...))$root ; c
