@@ -18,4 +18,30 @@ curve(sapply(x, F),
       xlab = "x",
       ylab = "F(x)",
       main = "Distribution function F(x)")
+
+ # Obtain the expression of F(x) in each interval
+  get_coefficients <- function(points) {
+    
+    A <- cbind(1, points, points^2)
+    values <- sapply(points, F)
+    
+    coefficients <- solve(A, values)
+    
+    return(coefficients)
+  }
+  
+  # n <= x <= p
+  coef1 <- get_coefficients(c(n, number between n and p, p))
+  
+  # q <= x <= r
+  coef2 <- get_coefficients(c(q, number between q and r, r))
+  
+  # Remove very small numerical errors
+  coef1[abs(coef1) < 1e-10] <- 0
+  coef2[abs(coef2) < 1e-10] <- 0
+  
+  coef1
+  coef2
+  round(coef1, 4) # n <= x <= p
+  round(coef2, 4) # q <= x <= r
 #---------------------------------------------------
