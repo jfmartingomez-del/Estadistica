@@ -1,27 +1,25 @@
 #------------- MEDIAN, MODE AND INTERQUARTILE RANGE -------------
-
 # Median: F(Me) = 0.5
 median <- uniroot(function(x) {
   F(x) - 0.5
-}, interval = c(0, 2))$root
-
+}, interval = c(a, b))$root
 
 # Mode: value of x where f(x) is maximum
 mode <- optimize(f,
-                 interval = c(0, 2),
+                 interval = c(a, b),
                  maximum = TRUE)$maximum
 
 
 # First quartile: F(Q1) = 0.25
 Q1 <- uniroot(function(x) {
   F(x) - 0.25
-}, interval = c(0, 2))$root
+}, interval = c(a, b))$root
 
 
 # Third quartile: F(Q3) = 0.75
 Q3 <- uniroot(function(x) {
   F(x) - 0.75
-}, interval = c(0, 2))$root
+}, interval = c(a, b))$root
 
 
 # Interquartile range
