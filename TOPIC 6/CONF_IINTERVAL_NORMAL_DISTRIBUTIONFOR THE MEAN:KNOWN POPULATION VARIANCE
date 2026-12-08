@@ -1,22 +1,11 @@
 #===========================================================
 # CONFIDENCE INTERVAL FOR THE MEAN:KNOWN POPULATION VARIANCE
 #===========================================================
-
-# Sample mean
-x_bar <- 
-
-# Population standard deviation
-sigma <- 
-
-# Sample size
-n <- 
-
-# Confidence level
-# Example: 0.95 means 95%
-confidence <- 0.95
-
-# Significance level
-alpha <- 1 - confidence
+x_bar <-    # Sample mean
+sigma <-     # Population standard deviation
+n <-       # Sample size
+confidence_level <- 0.95    # Confidence level, may change
+alpha <- 1 - confidence_level    # Significance level
 
 # Critical value of the standard normal distribution
 # For 95%, this is approximately 1.96
