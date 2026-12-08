@@ -1,0 +1,37 @@
+#===========================================================
+# SAMPLE MEAN:UNKNOWN SIGMA + LARGE SAMPLE
+#===========================================================
+
+# Population mean
+mu <- 
+
+# Sample standard deviation
+s <- 
+
+# Sample size
+n <- 
+
+# Sample mean value asked in the exercise
+x_bar <- 
+
+# Standard error
+# Since sigma is unknown, we use s
+standard_error <- s / sqrt(n)
+
+# Probability P(Xbar <= x_bar)
+prob_less_equal <- pnorm(
+  x_bar,
+  mean = mu,
+  sd = standard_error
+)
+
+# Probability P(Xbar > x_bar)
+prob_greater <- 1 - pnorm(
+  x_bar,
+  mean = mu,
+  sd = standard_error
+)
+
+standard_error
+prob_less_equal
+prob_greater
