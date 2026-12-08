@@ -1,0 +1,49 @@
+#-----------------------------------------------------------
+#UNKNOWN BUT EQUAL VARIANCES + SMALL SAMPLES
+# n1 + n2 <= 30
+#-----------------------------------------------------------
+
+x_bar1 <- 
+x_bar2 <- 
+
+s1 <- 
+s2 <- 
+
+n1 <- 
+n2 <- 
+
+confidence <- 0.95
+alpha <- 1 - confidence
+
+# Pooled variance
+sp2 <- (
+  (n1 - 1) * s1^2 +
+  (n2 - 1) * s2^2
+) / (n1 + n2 - 2)
+
+# Pooled standard deviation
+sp <- sqrt(sp2)
+
+# Degrees of freedom
+df <- n1 + n2 - 2
+
+# Critical Student t value
+t <- qt(1 - alpha / 2, df = df)
+
+# Standard error
+standard_error <- sp * sqrt(
+  1 / n1 +
+  1 / n2
+)
+
+# Margin of error
+error <- t * standard_error
+
+# Difference
+difference <- x_bar1 - x_bar2
+
+# Confidence interval
+lower <- difference - error
+upper <- difference + error
+
+c(lower, upper)
