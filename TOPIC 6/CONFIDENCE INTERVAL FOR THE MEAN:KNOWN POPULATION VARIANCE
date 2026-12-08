@@ -1,0 +1,37 @@
+#===========================================================
+# CONFIDENCE INTERVAL FOR THE MEAN:KNOWN POPULATION VARIANCE
+#===========================================================
+
+# Sample mean
+x_bar <- 
+
+# Population standard deviation
+sigma <- 
+
+# Sample size
+n <- 
+
+# Confidence level
+# Example: 0.95 means 95%
+confidence <- 0.95
+
+# Significance level
+alpha <- 1 - confidence
+
+# Critical value of the standard normal distribution
+# For 95%, this is approximately 1.96
+z <- qnorm(1 - alpha / 2)
+
+# Margin of error
+# IMPORTANT:
+# z MULTIPLIES sigma / sqrt(n)
+error <- z * sigma / sqrt(n)
+
+# Lower limit of the confidence interval
+lower <- x_bar - error
+
+# Upper limit of the confidence interval
+upper <- x_bar + error
+
+# Confidence interval
+c(lower, upper)
