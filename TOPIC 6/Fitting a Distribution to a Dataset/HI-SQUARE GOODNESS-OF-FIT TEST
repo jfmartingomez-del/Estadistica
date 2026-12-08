@@ -1,0 +1,53 @@
+#===========================================================
+# CHI-SQUARE GOODNESS-OF-FIT TEST
+#===========================================================
+
+# Observed absolute frequencies
+observed <- c()
+
+# Theoretical probabilities for each class
+probabilities <- c()
+
+# Total sample size
+n <- sum(observed)
+
+# Expected frequencies
+expected <- n * probabilities
+
+# Chi-square statistic
+chi_value <- sum(
+  (observed - expected)^2 /
+  expected
+)
+
+# Number of classes
+k <- length(observed)
+
+# Number of parameters estimated from the sample
+m <- 0
+
+# Degrees of freedom
+df <- k - m - 1
+
+# Right-tail p-value
+p_value <- 1 - pchisq(
+  chi_value,
+  df = df
+)
+
+chi_value
+expected
+df
+p_value
+
+
+# Check that expected frequencies are at least 5
+expected
+
+
+# Alternative formula
+chi_value_alt <- sum(
+  observed^2 / expected
+) - n
+
+chi_value_alt
