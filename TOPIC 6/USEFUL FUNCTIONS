@@ -1,0 +1,62 @@
+#===========================================================
+#                 USEFUL R FUNCTIONS
+#===========================================================
+
+# Mean of a sample
+mean(x)
+
+# Sample quasi-variance
+var(x)
+
+# Sample standard deviation
+sd(x)
+
+# Number of elements
+length(x)
+
+
+#-----------------------------------------------------------
+# NORMAL DISTRIBUTION
+#-----------------------------------------------------------
+
+# P(X <= x)
+pnorm(x, mean = mu, sd = sigma)
+
+# Value x such that P(X <= x) = probability
+qnorm(probability)
+
+
+#-----------------------------------------------------------
+# STUDENT t DISTRIBUTION
+#-----------------------------------------------------------
+
+# P(T <= t)
+pt(t, df)
+
+# Critical t value
+qt(probability, df)
+
+
+#-----------------------------------------------------------
+# CHI-SQUARE DISTRIBUTION
+#-----------------------------------------------------------
+
+# P(Chi-square <= x)
+pchisq(x, df)
+
+# Critical chi-square value
+qchisq(probability, df)
+
+
+#-----------------------------------------------------------
+# GREATER THAN PROBABILITIES
+#-----------------------------------------------------------
+
+# P(X > x) for a normal distribution
+1 - pnorm(x, mean = mu, sd = sigma)
+
+# P(T > t)
+1 - pt(t, df)
+
+# P(Chi-square > x)
+1 - pchisq(x, df)
