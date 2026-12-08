@@ -1,0 +1,41 @@
+#===========================================================
+# CONFIDENCE INTERVAL FOR POPULATION VARIANCE
+#===========================================================
+
+# Sample size
+n <- 
+
+# Sample quasi-variance
+s2 <- 
+
+# Confidence level
+confidence <- 0.95
+
+# Significance level
+alpha <- 1 - confidence
+
+# Degrees of freedom
+df <- n - 1
+
+# Lower chi-square critical value
+chi_lower <- qchisq(
+  alpha / 2,
+  df = df
+)
+
+# Upper chi-square critical value
+chi_upper <- qchisq(
+  1 - alpha / 2,
+  df = df
+)
+
+# Lower limit of the variance interval
+# Notice that chi_upper goes in the denominator
+lower <- (n - 1) * s2 / chi_upper
+
+# Upper limit of the variance interval
+# Notice that chi_lower goes in the denominator
+upper <- (n - 1) * s2 / chi_lower
+
+# Confidence interval for sigma^2
+c(lower, upper)
