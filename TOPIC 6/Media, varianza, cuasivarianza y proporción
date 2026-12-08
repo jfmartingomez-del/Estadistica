@@ -1,16 +1,14 @@
 #------------- SAMPLE STATISTICS -------------
 
 x <- c()   # Sample data
-
 n <- length(x)
 
 # Sample mean
 sample_mean <- mean(x)
 
-# Sample variance: divides by n
-sample_variance <- sum((x - mean(x))^2) / n
+population_variance <- sum((x - mean(x))^2) / n
 
-# Sample quasi-variance: divides by n - 1
+# Sample quasi-variance: divides by n - 1 (S^2)
 sample_quasivariance <- var(x)
 
 # Sample standard deviation
