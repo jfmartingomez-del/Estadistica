@@ -1,0 +1,45 @@
+#-----------------------------------------------------------
+# UNKNOWN AND DIFFERENT VARIANCES + SMALL SAMPLES
+# WELCH
+#-----------------------------------------------------------
+
+x_bar1 <- 
+x_bar2 <- 
+
+s1 <- 
+s2 <- 
+
+n1 <- 
+n2 <- 
+
+confidence <- 0.95
+alpha <- 1 - confidence
+
+# Standard error
+standard_error <- sqrt(
+  s1^2 / n1 +
+  s2^2 / n2
+)
+
+# Welch degrees of freedom
+df <- (
+  (s1^2 / n1 + s2^2 / n2)^2
+) / (
+  (s1^2 / n1)^2 / (n1 - 1) +
+  (s2^2 / n2)^2 / (n2 - 1)
+)
+
+# Critical Student t value
+t <- qt(1 - alpha / 2, df = df)
+
+# Margin of error
+error <- t * standard_error
+
+# Difference
+difference <- x_bar1 - x_bar2
+
+# Confidence interval
+lower <- difference - error
+upper <- difference + error
+
+c(lower, upper)
