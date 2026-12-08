@@ -1,0 +1,42 @@
+#===========================================================
+# TEST FOR EQUALITY OF TWO PROPORTIONS
+#===========================================================
+
+n1 <- 
+nA1 <- 
+
+n2 <- 
+nA2 <- 
+
+# Sample proportions
+p_hat1 <- nA1 / n1
+p_hat2 <- nA2 / n2
+
+alpha <- 0.05
+
+# Standard error
+standard_error <- sqrt(
+  p_hat1 * (1 - p_hat1) / n1 +
+  p_hat2 * (1 - p_hat2) / n2
+)
+
+# Test statistic
+E <- (
+  p_hat1 - p_hat2
+) / standard_error
+
+# Ha: p1 < p2
+p_value_left <- pnorm(E)
+
+# Ha: p1 > p2
+p_value_right <- 1 - pnorm(E)
+
+# Ha: p1 != p2
+p_value_two <- 2 * (
+  1 - pnorm(abs(E))
+)
+
+E
+p_value_left
+p_value_right
+p_value_two
