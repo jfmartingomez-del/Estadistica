@@ -1,0 +1,41 @@
+#===========================================================
+# FITTING A POISSON DISTRIBUTION
+#===========================================================
+
+x <- c()
+
+# Estimate lambda using the sample mean
+lambda_hat <- mean(x)
+
+lambda_hat
+
+
+
+#===========================================================
+# FITTING A BINOMIAL DISTRIBUTION
+#===========================================================
+
+n <-       # Sample size
+nA <-      # Number of successes
+
+# Estimate p
+p_hat <- nA / n
+
+p_hat
+
+
+
+#===========================================================
+# FITTING A NORMAL DISTRIBUTION
+#===========================================================
+
+x <- c()
+
+# Estimate mu
+mu_hat <- mean(x)
+
+# Estimate sigma
+sigma_hat <- sd(x)
+
+mu_hat
+sigma_hat
