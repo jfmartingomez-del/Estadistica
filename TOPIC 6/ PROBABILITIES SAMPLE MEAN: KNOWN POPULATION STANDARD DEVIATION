@@ -7,7 +7,6 @@ sigma <-      # Population standard deviation
 n <-     # Sample size
 x_bar <-       # Value of the sample mean asked in the exercise
 
-# Standard error of the sample mean
 # This is the standard deviation of Xbar
 standard_error <- sigma / sqrt(n)
 
