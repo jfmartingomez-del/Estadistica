@@ -1,0 +1,41 @@
+#===========================================================
+# HYPOTHESIS TEST FOR ONE PROPORTION
+#===========================================================
+
+n <-          # Sample size
+nA <-         # Number satisfying condition A
+
+p0 <-         # Proportion under H0
+
+# Sample proportion
+p_hat <- nA / n
+
+alpha <- 0.05
+
+# Standard error according to the PDF
+standard_error <- sqrt(
+  p_hat * (1 - p_hat) / n
+)
+
+# Test statistic
+z_value <- (p_hat - p0) / standard_error
+
+# Left-tailed
+# Ha: p < p0
+p_value_left <- pnorm(z_value)
+
+# Right-tailed
+# Ha: p > p0
+p_value_right <- 1 - pnorm(z_value)
+
+# Two-tailed
+# Ha: p != p0
+p_value_two <- 2 * (
+  1 - pnorm(abs(z_value))
+)
+
+p_hat
+z_value
+p_value_left
+p_value_right
+p_value_two
