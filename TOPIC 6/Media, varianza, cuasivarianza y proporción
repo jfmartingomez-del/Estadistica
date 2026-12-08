@@ -1,0 +1,22 @@
+#------------- SAMPLE STATISTICS -------------
+
+x <- c()   # Sample data
+
+n <- length(x)
+
+# Sample mean
+sample_mean <- mean(x)
+
+# Sample variance: divides by n
+sample_variance <- sum((x - mean(x))^2) / n
+
+# Sample quasi-variance: divides by n - 1
+sample_quasivariance <- var(x)
+
+# Sample standard deviation
+sample_sd <- sd(x)
+
+sample_mean
+sample_variance
+sample_quasivariance
+sample_sd
