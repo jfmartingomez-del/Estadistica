@@ -37,3 +37,4 @@ prob_greater <- 1 - pnorm(
 standard_error
 prob_less_equal
 prob_greater
+#............................................................
