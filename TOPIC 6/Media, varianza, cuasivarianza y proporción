@@ -20,3 +20,13 @@ sample_mean
 sample_variance
 sample_quasivariance
 sample_sd
+----------------------------------------------
+#------------- SAMPLE PROPORTION -------------
+
+n <-       # Sample size
+nA <-      # Number of elements satisfying condition A
+
+p_hat <- nA / n
+
+p_hat
+------------------------------------------------
