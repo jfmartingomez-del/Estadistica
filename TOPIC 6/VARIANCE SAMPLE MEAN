@@ -1,0 +1,15 @@
+#===========================================================
+# VARIANCE OF THE SAMPLE MEAN
+#===========================================================
+
+# Population standard deviation
+sigma <- 
+
+# Sample size
+n <- 
+
+# Variance of the sample mean
+# Var(Xbar) = sigma^2 / n
+variance_xbar <- sigma^2 / n
+
+variance_xbar
