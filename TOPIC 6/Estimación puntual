@@ -1,21 +1,16 @@
 #------------- POINT ESTIMATION -------------
 
+# Write the sample data here
 x <- c()
 
-# Estimate population mean
+# Estimate of the population mean mu
+# We estimate mu using the sample mean
 mu_hat <- mean(x)
 
-# Estimate population variance
+# Estimate of the population variance sigma^2
+# We estimate it using the sample quasi-variance
 sigma2_hat <- var(x)
 
 mu_hat
 sigma2_hat
 ---------------------------------------------
-----------------PROPORTION-------------------
-n <- 
-nA <- 
-
-p_hat <- nA / n
-
-p_hat
-----------------------------------------------
