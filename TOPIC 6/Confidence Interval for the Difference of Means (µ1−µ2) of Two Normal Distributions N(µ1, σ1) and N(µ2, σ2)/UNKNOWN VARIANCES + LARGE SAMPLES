@@ -1,0 +1,38 @@
+#-----------------------------------------------------------
+#UNKNOWN VARIANCES + LARGE SAMPLES
+# n1 + n2 > 30
+#-----------------------------------------------------------
+
+x_bar1 <-      # Sample mean 1
+x_bar2 <-      # Sample mean 2
+
+s1 <-           # Sample standard deviation 1
+s2 <-           # Sample standard deviation 2
+
+n1 <-           # Sample size 1
+n2 <-           # Sample size 2
+
+confidence <- 0.95
+alpha <- 1 - confidence
+
+# Critical normal value
+z <- qnorm(1 - alpha / 2)
+
+# Standard error
+# Sigma is unknown, so we use s1 and s2
+standard_error <- sqrt(
+  s1^2 / n1 +
+  s2^2 / n2
+)
+
+# Margin of error
+error <- z * standard_error
+
+# Difference of means
+difference <- x_bar1 - x_bar2
+
+# Confidence interval
+lower <- difference - error
+upper <- difference + error
+
+c(lower, upper)
