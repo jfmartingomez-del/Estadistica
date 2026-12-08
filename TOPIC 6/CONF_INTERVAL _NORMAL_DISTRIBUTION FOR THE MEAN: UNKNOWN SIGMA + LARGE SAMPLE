@@ -2,20 +2,11 @@
 # CONFIDENCE INTERVAL FOR THE MEAN:UNKNOWN SIGMA + LARGE SAMPLE
 #===========================================================
 
-# Sample mean
-x_bar <- 
-
-# Sample standard deviation
-s <- 
-
-# Sample size
-n <- 
-
-# Confidence level
-confidence <- 0.95
-
-# Significance level
-alpha <- 1 - confidence
+x_bar <-         # Sample mean
+s <-             # Sample standard deviation
+n <-             # Sample size
+confidence <- 0.95    # Confidence level
+alpha <- 1 - confidence    # Significance level
 
 # Critical value of the standard normal distribution
 z <- qnorm(1 - alpha / 2)
