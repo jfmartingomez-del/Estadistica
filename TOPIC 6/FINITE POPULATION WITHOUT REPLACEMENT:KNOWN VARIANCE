@@ -1,0 +1,43 @@
+#===========================================================
+#FINITE POPULATION WITHOUT REPLACEMENT:KNOWN VARIANCE
+#===========================================================
+
+# Population mean
+mu <- 
+
+# Population standard deviation
+sigma <- 
+
+# Population size
+N <- 
+
+# Sample size
+n <- 
+
+# Sample mean value asked in the exercise
+x_bar <- 
+
+# Finite population correction
+correction <- sqrt((N - n) / (N - 1))
+
+# Standard error including the finite population correction
+standard_error <- (sigma / sqrt(n)) * correction
+
+# P(Xbar <= x_bar)
+prob_less_equal <- pnorm(
+  x_bar,
+  mean = mu,
+  sd = standard_error
+)
+
+# P(Xbar > x_bar)
+prob_greater <- 1 - pnorm(
+  x_bar,
+  mean = mu,
+  sd = standard_error
+)
+
+correction
+standard_error
+prob_less_equal
+prob_greater
