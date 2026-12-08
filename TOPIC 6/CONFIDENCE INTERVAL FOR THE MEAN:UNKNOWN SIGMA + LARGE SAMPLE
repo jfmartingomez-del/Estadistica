@@ -1,0 +1,34 @@
+#===========================================================
+# CONFIDENCE INTERVAL FOR THE MEAN:UNKNOWN SIGMA + LARGE SAMPLE
+#===========================================================
+
+# Sample mean
+x_bar <- 
+
+# Sample standard deviation
+s <- 
+
+# Sample size
+n <- 
+
+# Confidence level
+confidence <- 0.95
+
+# Significance level
+alpha <- 1 - confidence
+
+# Critical value of the standard normal distribution
+z <- qnorm(1 - alpha / 2)
+
+# Margin of error
+# We use s because sigma is unknown
+error <- z * s / sqrt(n)
+
+# Lower limit
+lower <- x_bar - error
+
+# Upper limit
+upper <- x_bar + error
+
+# Confidence interval
+c(lower, upper)
