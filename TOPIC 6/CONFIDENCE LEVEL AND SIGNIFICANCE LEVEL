@@ -1,0 +1,13 @@
+#===========================================================
+# CONFIDENCE LEVEL AND SIGNIFICANCE LEVEL
+#===========================================================
+
+# Confidence level
+# Example: 95%
+confidence <- 0.95
+
+# Significance level
+# alpha = 1 - confidence level
+alpha <- 1 - confidence
+
+alpha
