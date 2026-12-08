@@ -1,0 +1,43 @@
+#===========================================================
+# SAMPLE QUASI-VARIANCE: CHI-SQUARE
+#===========================================================
+
+# Sample size
+n <- 
+
+# Sample quasi-variance S^2
+S2 <- 
+
+# Population standard deviation sigma
+sigma <- 
+
+# Transform S^2 into a chi-square statistic
+# (n - 1)S^2 / sigma^2 follows a chi-square distribution
+chi_value <- (n - 1) * S2 / sigma^2
+
+# Degrees of freedom
+df <- n - 1
+
+#-----------------------------------------------------------
+# P(Chi-square <= chi_value)
+#-----------------------------------------------------------
+
+prob_less_equal <- pchisq(
+  chi_value,
+  df = df
+)
+
+#-----------------------------------------------------------
+# P(Chi-square > chi_value)
+#-----------------------------------------------------------
+
+# pchisq gives the probability on the left
+# so for "greater than" we subtract from 1
+prob_greater <- 1 - pchisq(
+  chi_value,
+  df = df
+)
+
+chi_value
+prob_less_equal
+prob_greater
