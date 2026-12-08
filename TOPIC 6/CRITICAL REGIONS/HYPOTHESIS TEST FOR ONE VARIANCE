@@ -1,0 +1,51 @@
+#===========================================================
+# HYPOTHESIS TEST FOR ONE VARIANCE
+#===========================================================
+
+n <-           # Sample size
+s2 <-          # Sample quasi-variance
+sigma02 <-     # Variance under H0
+
+alpha <- 0.05
+
+# Chi-square statistic
+chi_value <- (n - 1) * s2 / sigma02
+
+# Degrees of freedom
+df <- n - 1
+
+# Left-tailed
+# Ha: sigma^2 < sigma0^2
+p_value_left <- pchisq(
+  chi_value,
+  df = df
+)
+
+# Right-tailed
+# Ha: sigma^2 > sigma0^2
+p_value_right <- 1 - pchisq(
+  chi_value,
+  df = df
+)
+
+# Two-tailed
+# Ha: sigma^2 != sigma0^2
+left_area <- pchisq(
+  chi_value,
+  df = df
+)
+
+right_area <- 1 - pchisq(
+  chi_value,
+  df = df
+)
+
+p_value_two <- 2 * min(
+  left_area,
+  right_area
+)
+
+chi_value
+p_value_left
+p_value_right
+p_value_two
