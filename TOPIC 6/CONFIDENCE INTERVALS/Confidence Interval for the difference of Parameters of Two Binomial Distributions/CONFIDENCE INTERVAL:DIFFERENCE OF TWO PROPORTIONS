@@ -1,0 +1,37 @@
+#===========================================================
+# CONFIDENCE INTERVAL:DIFFERENCE OF TWO PROPORTIONS
+#===========================================================
+
+n1 <-          # Sample size 1
+nA1 <-         # Number satisfying condition in sample 1
+
+n2 <-          # Sample size 2
+nA2 <-         # Number satisfying condition in sample 2
+
+# Sample proportions
+p_hat1 <- nA1 / n1
+p_hat2 <- nA2 / n2
+
+confidence <- 0.95
+alpha <- 1 - confidence
+
+# Critical normal value
+z <- qnorm(1 - alpha / 2)
+
+# Standard error
+standard_error <- sqrt(
+  p_hat1 * (1 - p_hat1) / n1 +
+  p_hat2 * (1 - p_hat2) / n2
+)
+
+# Difference of proportions
+difference <- p_hat1 - p_hat2
+
+# Margin of error
+error <- z * standard_error
+
+# Confidence interval
+lower <- difference - error
+upper <- difference + error
+
+c(lower, upper)
