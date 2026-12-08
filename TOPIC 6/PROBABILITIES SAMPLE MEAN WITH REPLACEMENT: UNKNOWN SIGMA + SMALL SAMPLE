@@ -2,17 +2,10 @@
 # SAMPLE MEAN:UNKNOWN SIGMA + SMALL SAMPLE
 #===========================================================
 
-# Sample size
-n <- 
-
-# Sample standard deviation
-s <- 
-
-# Sample mean
-x_bar <- 
-
-# Population mean
-mu <- 
+n <-   # Sample size
+s <-     # Sample standard deviation
+x_bar <-         # Sample mean
+mu <-         # Population mean
 
 # Student t statistic
 # We compare the sample mean with the population mean
