@@ -1,15 +1,9 @@
 #===========================================================
-# FINITE POPULATION: UNKNOWN SIGMA + LARGE SAMPLE
+# PROBABILITIES FINITE POPULATION: UNKNOWN SIGMA + LARGE SAMPLE
 #===========================================================
-
-# Sample standard deviation
-s <- 
-
-# Population size
-N <- 
-
-# Sample size
-n <- 
+s <-       # Sample standard deviation
+N <-       # Population size
+n <-       # Sample size
 
 # Standard error using s instead of sigma
 # and applying the finite population correction
