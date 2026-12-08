@@ -1,0 +1,21 @@
+#------------- POINT ESTIMATION -------------
+
+x <- c()
+
+# Estimate population mean
+mu_hat <- mean(x)
+
+# Estimate population variance
+sigma2_hat <- var(x)
+
+mu_hat
+sigma2_hat
+---------------------------------------------
+----------------PROPORTION-------------------
+n <- 
+nA <- 
+
+p_hat <- nA / n
+
+p_hat
+----------------------------------------------
