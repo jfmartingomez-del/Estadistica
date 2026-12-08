@@ -1,13 +1,44 @@
 #===========================================================
-# PROBABILITIES FINITE POPULATION: UNKNOWN SIGMA + LARGE SAMPLE
+# PROBABILITIES FINITE POPULATION:
+# UNKNOWN SIGMA + LARGE SAMPLE
 #===========================================================
-s <-       # Sample standard deviation
-N <-       # Population size
-n <-       # Sample size
 
-# Standard error using s instead of sigma
-# and applying the finite population correction
-standard_error <- (s / sqrt(n)) *
-                  sqrt((N - n) / (N - 1))
+mu <-        # Population mean
+s <-         # Sample standard deviation
+N <-         # Population size
+n <-         # Sample size
+x_bar <-     # Value of the sample mean asked in the exercise
+
+# Finite population correction
+correction <- sqrt((N - n) / (N - 1))
+
+# Standard error of Xbar
+# Sigma is unknown, so we use s
+standard_error <- (s / sqrt(n)) * correction
+
+
+#-----------------------------------------------------------
+# P(Xbar <= x_bar)
+#-----------------------------------------------------------
+
+prob_less_equal <- pnorm(
+  x_bar,
+  mean = mu,
+  sd = standard_error
+)
+
+
+#-----------------------------------------------------------
+# P(Xbar > x_bar)
+#-----------------------------------------------------------
+
+prob_greater <- 1 - pnorm(
+  x_bar,
+  mean = mu,
+  sd = standard_error
+)
+
 
 standard_error
+prob_less_equal
+prob_greater
