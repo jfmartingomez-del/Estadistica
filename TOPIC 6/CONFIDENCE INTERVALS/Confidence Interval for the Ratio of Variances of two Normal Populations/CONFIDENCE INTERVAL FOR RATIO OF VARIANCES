@@ -1,0 +1,39 @@
+#===========================================================
+#CONFIDENCE INTERVAL FOR RATIO OF VARIANCES
+#===========================================================
+
+s1 <-        # Sample standard deviation 1
+s2 <-        # Sample standard deviation 2
+
+n1 <-        # Sample size 1
+n2 <-        # Sample size 2
+
+confidence <- 0.95
+alpha <- 1 - confidence
+
+# Degrees of freedom
+df1 <- n1 - 1
+df2 <- n2 - 1
+
+# Sample variances ratio
+ratio <- s1^2 / s2^2
+
+# F critical values
+F_lower <- qf(
+  alpha / 2,
+  df1 = df1,
+  df2 = df2
+)
+
+F_upper <- qf(
+  1 - alpha / 2,
+  df1 = df1,
+  df2 = df2
+)
+
+# Confidence interval
+# Critical values are crossed because F is in the denominator
+lower <- ratio / F_upper
+upper <- ratio / F_lower
+
+c(lower, upper)
