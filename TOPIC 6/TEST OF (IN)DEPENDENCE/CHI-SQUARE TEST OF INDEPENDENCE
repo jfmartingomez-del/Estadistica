@@ -1,0 +1,52 @@
+#===========================================================
+# CHI-SQUARE TEST OF INDEPENDENCE
+#===========================================================
+
+# Observed contingency table
+observed <- matrix(
+  c(),
+  nrow = ,
+  byrow = TRUE
+)
+
+# Total sample size
+n <- sum(observed)
+
+# Row totals
+row_totals <- rowSums(observed)
+
+# Column totals
+col_totals <- colSums(observed)
+
+# Expected frequencies
+expected <- outer(
+  row_totals,
+  col_totals
+) / n
+
+expected
+
+# Chi-square statistic
+chi_value <- sum(
+  (observed - expected)^2 /
+  expected
+)
+
+# Number of rows
+k <- nrow(observed)
+
+# Number of columns
+m <- ncol(observed)
+
+# Degrees of freedom
+df <- (k - 1) * (m - 1)
+
+# p-value
+p_value <- 1 - pchisq(
+  chi_value,
+  df = df
+)
+
+chi_value
+df
+p_value
