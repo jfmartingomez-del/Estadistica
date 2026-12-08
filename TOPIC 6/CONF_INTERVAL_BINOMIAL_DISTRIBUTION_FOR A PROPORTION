@@ -1,21 +1,11 @@
 #===========================================================
 # CONFIDENCE INTERVAL FOR A PROPORTION
 #===========================================================
-
-# Sample size
-n <- 
-
-# Number of observations satisfying condition A
-nA <- 
-
-# Sample proportion
-p_hat <- nA / n
-
-# Confidence level
-confidence <- 0.95
-
-# Significance level
-alpha <- 1 - confidence
+n <-       # Sample size
+nA <-     # Number of observations satisfying condition A
+p_hat <- nA / n      # Sample proportion
+confidence <- 0.95    # Confidence level
+alpha <- 1 - confidence    # Significance level
 
 # Critical value of the standard normal distribution
 z <- qnorm(1 - alpha / 2)
