@@ -1,5 +1,5 @@
 #===========================================================
-#SAMPLE MEAN: KNOWN POPULATION STANDARD DEVIATION
+# PROBABILITIES SAMPLE MEAN: KNOWN POPULATION STANDARD DEVIATION
 #===========================================================
 
 mu <-       # Population mean
