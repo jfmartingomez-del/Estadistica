@@ -1,0 +1,12 @@
+#===========================================================
+# GENERAL DECISION RULE FOR HYPOTHESIS TESTS
+#===========================================================
+
+# If p-value <= alpha -> reject H0
+# If p-value > alpha  -> accept H0
+
+if (p_value <= alpha) {
+  print("Reject H0")
+} else {
+  print("Accept H0")
+}
