@@ -1,0 +1,37 @@
+#===========================================================
+# SAMPLE PROPORTION: LARGE SAMPLE
+# n > 30
+#===========================================================
+
+p <-          # Population proportion
+n <-          # Sample size
+p_hat <-      # Sample proportion value asked in the exercise
+
+# Standard error of the sample proportion
+standard_error <- sqrt(
+  p * (1 - p) / n
+)
+
+#-----------------------------------------------------------
+# P(p_hat <= given value)
+#-----------------------------------------------------------
+
+prob_less_equal <- pnorm(
+  p_hat,
+  mean = p,
+  sd = standard_error
+)
+
+#-----------------------------------------------------------
+# P(p_hat > given value)
+#-----------------------------------------------------------
+
+prob_greater <- 1 - pnorm(
+  p_hat,
+  mean = p,
+  sd = standard_error
+)
+
+standard_error
+prob_less_equal
+prob_greater
