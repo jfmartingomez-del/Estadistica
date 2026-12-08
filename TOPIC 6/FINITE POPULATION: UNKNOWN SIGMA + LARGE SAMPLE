@@ -1,0 +1,19 @@
+#===========================================================
+# FINITE POPULATION: UNKNOWN SIGMA + LARGE SAMPLE
+#===========================================================
+
+# Sample standard deviation
+s <- 
+
+# Population size
+N <- 
+
+# Sample size
+n <- 
+
+# Standard error using s instead of sigma
+# and applying the finite population correction
+standard_error <- (s / sqrt(n)) *
+                  sqrt((N - n) / (N - 1))
+
+standard_error
