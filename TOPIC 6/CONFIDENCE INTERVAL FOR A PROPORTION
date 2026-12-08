@@ -1,0 +1,38 @@
+#===========================================================
+# CONFIDENCE INTERVAL FOR A PROPORTION
+#===========================================================
+
+# Sample size
+n <- 
+
+# Number of observations satisfying condition A
+nA <- 
+
+# Sample proportion
+p_hat <- nA / n
+
+# Confidence level
+confidence <- 0.95
+
+# Significance level
+alpha <- 1 - confidence
+
+# Critical value of the standard normal distribution
+z <- qnorm(1 - alpha / 2)
+
+# Standard error of the sample proportion
+standard_error <- sqrt(
+  p_hat * (1 - p_hat) / n
+)
+
+# Margin of error
+error <- z * standard_error
+
+# Lower limit
+lower <- p_hat - error
+
+# Upper limit
+upper <- p_hat + error
+
+# Confidence interval
+c(lower, upper)
