@@ -1,5 +1,5 @@
 #===========================================================
-# HYPOTHESIS TEST FOR ONE MEAN NOWN SIGMA
+# HYPOTHESIS TEST FOR ONE MEAN KNOWN SIGMA
 #===========================================================
 
 x_bar <-      # Sample mean
