@@ -1,6 +1,0 @@
-----------------PROPORTION-------------------
-n <-     # Sample Size
-nA <-    # Number of elements satisfying condition A
-
-p_hat <- nA / n ; p_hat
-----------------------------------------------
