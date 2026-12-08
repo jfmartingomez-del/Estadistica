@@ -1,0 +1,47 @@
+#===========================================================
+# 5. SAMPLE MEAN: KNOWN POPULATION STANDARD DEVIATION
+#===========================================================
+
+# Population mean
+mu <- 
+
+# Population standard deviation
+sigma <- 
+
+# Sample size
+n <- 
+
+# Value of the sample mean asked in the exercise
+x_bar <- 
+
+# Standard error of the sample mean
+# This is the standard deviation of Xbar
+standard_error <- sigma / sqrt(n)
+
+#-----------------------------------------------------------
+# P(Xbar <= x_bar)
+#-----------------------------------------------------------
+
+# Probability that the sample mean is less than
+# or equal to x_bar
+prob_less_equal <- pnorm(
+  x_bar,
+  mean = mu,
+  sd = standard_error
+)
+
+#-----------------------------------------------------------
+# P(Xbar > x_bar)
+#-----------------------------------------------------------
+
+# pnorm gives P(Xbar <= x_bar)
+# Therefore, for "greater than", we subtract from 1
+prob_greater <- 1 - pnorm(
+  x_bar,
+  mean = mu,
+  sd = standard_error
+)
+
+standard_error
+prob_less_equal
+prob_greater
