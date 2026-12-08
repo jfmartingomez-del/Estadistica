@@ -1,21 +1,11 @@
 #===========================================================
 #FINITE POPULATION WITHOUT REPLACEMENT:KNOWN VARIANCE
 #===========================================================
-
-# Population mean
-mu <- 
-
-# Population standard deviation
-sigma <- 
-
-# Population size
-N <- 
-
-# Sample size
-n <- 
-
-# Sample mean value asked in the exercise
-x_bar <- 
+mu <-   # Population mean
+sigma <-       # Population standard deviation
+N <-       # Population size
+n <-       # Sample size
+x_bar <-     # Sample mean value asked in the exercise
 
 # Finite population correction
 correction <- sqrt((N - n) / (N - 1))
