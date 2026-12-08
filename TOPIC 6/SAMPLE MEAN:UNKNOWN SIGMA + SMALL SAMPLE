@@ -1,0 +1,44 @@
+#===========================================================
+# SAMPLE MEAN:UNKNOWN SIGMA + SMALL SAMPLE
+#===========================================================
+
+# Sample size
+n <- 
+
+# Sample standard deviation
+s <- 
+
+# Sample mean
+x_bar <- 
+
+# Population mean
+mu <- 
+
+# Student t statistic
+# We compare the sample mean with the population mean
+t_value <- (x_bar - mu) / (s / sqrt(n))
+
+# Degrees of freedom are n - 1
+df <- n - 1
+
+#-----------------------------------------------------------
+# P(T <= t_value)
+#-----------------------------------------------------------
+
+prob_less_equal <- pt(
+  t_value,
+  df = df
+)
+
+#-----------------------------------------------------------
+# P(T > t_value)
+#-----------------------------------------------------------
+
+prob_greater <- 1 - pt(
+  t_value,
+  df = df
+)
+
+t_value
+prob_less_equal
+prob_greater
