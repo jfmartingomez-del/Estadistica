@@ -1,0 +1,32 @@
+#===========================================================
+# HYPOTHESIS TEST FOR ONE MEAN NOWN SIGMA
+#===========================================================
+
+x_bar <-      # Sample mean
+mu0 <-         # Mean under H0
+sigma <-       # Population standard deviation
+n <-           # Sample size
+
+alpha <- 0.05
+
+# Test statistic
+z_value <- (x_bar - mu0) / (sigma / sqrt(n))
+
+# Left-tailed test
+# Ha: mu < mu0
+p_value_left <- pnorm(z_value)
+
+# Right-tailed test
+# Ha: mu > mu0
+p_value_right <- 1 - pnorm(z_value)
+
+# Two-tailed test
+# Ha: mu != mu0
+p_value_two <- 2 * (
+  1 - pnorm(abs(z_value))
+)
+
+z_value
+p_value_left
+p_value_right
+p_value_two
