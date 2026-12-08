@@ -1,0 +1,55 @@
+#===========================================================
+# TEST FOR EQUALITY OF TWO VARIANCES F DISTRIBUTION
+#===========================================================
+
+s1 <- 
+s2 <- 
+
+n1 <- 
+n2 <- 
+
+alpha <- 0.05
+
+# F statistic
+F_value <- s1^2 / s2^2
+
+# Degrees of freedom
+df1 <- n1 - 1
+df2 <- n2 - 1
+
+# Ha: sigma1^2 < sigma2^2
+p_value_left <- pf(
+  F_value,
+  df1 = df1,
+  df2 = df2
+)
+
+# Ha: sigma1^2 > sigma2^2
+p_value_right <- 1 - pf(
+  F_value,
+  df1 = df1,
+  df2 = df2
+)
+
+# Ha: sigma1^2 != sigma2^2
+left_area <- pf(
+  F_value,
+  df1 = df1,
+  df2 = df2
+)
+
+right_area <- 1 - pf(
+  F_value,
+  df1 = df1,
+  df2 = df2
+)
+
+p_value_two <- 2 * min(
+  left_area,
+  right_area
+)
+
+F_value
+p_value_left
+p_value_right
+p_value_two
