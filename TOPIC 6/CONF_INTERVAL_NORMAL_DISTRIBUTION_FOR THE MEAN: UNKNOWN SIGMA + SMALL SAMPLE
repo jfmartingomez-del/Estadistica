@@ -1,24 +1,12 @@
 #===========================================================
 # CONFIDENCE INTERVAL FOR THE MEAN:UNKNOWN SIGMA + SMALL SAMPLE
 #===========================================================
-
-# Sample mean
-x_bar <- 
-
-# Sample standard deviation
-s <- 
-
-# Sample size
-n <- 
-
-# Confidence level
-confidence <- 0.95
-
-# Significance level
-alpha <- 1 - confidence
-
-# Degrees of freedom
-df <- n - 1
+x_bar <-       # Sample mean
+s <-           # Sample standard deviation
+n <-           # Sample size
+confidence <- 0.95      # Confidence level
+alpha <- 1 - confidence      # Significance level
+df <- n - 1             # Degrees of freedom
 
 # Critical value of the Student t distribution
 t <- qt(
