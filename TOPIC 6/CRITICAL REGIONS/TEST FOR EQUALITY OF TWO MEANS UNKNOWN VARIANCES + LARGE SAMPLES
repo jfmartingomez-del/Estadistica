@@ -1,0 +1,41 @@
+#===========================================================
+# TEST FOR EQUALITY OF TWO MEANS UNKNOWN VARIANCES + LARGE SAMPLES
+#===========================================================
+
+x_bar1 <- 
+x_bar2 <- 
+
+s1 <- 
+s2 <- 
+
+n1 <- 
+n2 <- 
+
+alpha <- 0.05
+
+# Standard error
+standard_error <- sqrt(
+  s1^2 / n1 +
+  s2^2 / n2
+)
+
+# Test statistic
+z_value <- (
+  x_bar1 - x_bar2
+) / standard_error
+
+# Left-tailed
+p_value_left <- pnorm(z_value)
+
+# Right-tailed
+p_value_right <- 1 - pnorm(z_value)
+
+# Two-tailed
+p_value_two <- 2 * (
+  1 - pnorm(abs(z_value))
+)
+
+z_value
+p_value_left
+p_value_right
+p_value_two
